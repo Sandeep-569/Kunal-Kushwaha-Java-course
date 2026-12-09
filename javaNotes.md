@@ -26,7 +26,7 @@
 
 # 1.How does java work
     1. .java file(human written) - source code
-    2. compiler(entire file convert to byte code)
+    2. javac compiler(entire file convert to byte code)
     3. .class file(byte code file)
     4. interpreter(line by line)(jvm)
     5. Machine code( 0 and 1)
